@@ -29,7 +29,8 @@ class DAO:
                     FROM authorship a1, authorship a2
                     WHERE a1.publication_id = a2.publication_id 
                     AND a1.author_id < a2.author_id
-                    GROUP BY a1.author_id, a2.author_id """
+                    GROUP BY a1.author_id, a2.author_id """ #la metto su DBeaver (tasto descro, nuovo SQL script)
+        #devo verificare che ciò che ottengo sia circa quello che mi serve(circa 2/3 colonne + il peso, se è pesato)
         cursor.execute(query)
 
         result = []
